@@ -1,2 +1,1 @@
-# HTML_RPS
-Projetos em HTML (Prontos e Em Desenvolvimento)
+# Bases de documentação para usar em atividades e cursos
